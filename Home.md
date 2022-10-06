@@ -10,3 +10,5 @@ Welcome to the SpaceWeather wiki!
 5. To extract downloaded file I used patool which it also have dependencies like gzip or 7z.
 6. After TEC ionex data extracted put it into arrays and plot the data. as time changes in an hourly manner the plot 
    also changes in the form. 
+![ionex-tec](https://user-images.githubusercontent.com/115136118/194337672-5a7bd148-afd1-4dfc-954c-eb17ce21db7e.png)
+

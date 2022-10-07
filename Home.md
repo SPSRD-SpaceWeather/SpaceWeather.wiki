@@ -18,7 +18,14 @@ Welcome to the SpaceWeather wiki!
 3. Reading the data with pandas to change it to data frame and 
 4. After it is changed into the data frame we use matplotlib to plot the data frame
 5. Then display the real time data hourly from kyoto dst
- 
+
+### Image Links and YouTube video link
+1. inserting the links to pyqt labels 
+![image](https://user-images.githubusercontent.com/115136118/194527346-076aae2b-7ced-472d-81b9-9f7290fbf272.png)
+2. It will update and send request at a certain time to the website and it use pyqt web class 
+![image](https://user-images.githubusercontent.com/115136118/194527491-4b8ccd1d-5434-4963-a035-dfcc29c4d4c8.png)
+
+
 
 
 

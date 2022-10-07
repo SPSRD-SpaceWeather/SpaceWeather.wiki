@@ -1,5 +1,5 @@
 Welcome to the SpaceWeather wiki!
-# Form creation and sample form
+# Form creation and TEC plots
 1. create a design for the form in Qt designer. 
 ![pyqt-form](https://user-images.githubusercontent.com/115136118/194311888-c10cd40a-b445-4ad9-9348-3cdca6c527aa.png)
 2. Change the designer auto-generated code to python script using pyuic5

@@ -24,6 +24,7 @@ Welcome to the SpaceWeather wiki!
 ![image](https://user-images.githubusercontent.com/115136118/194527346-076aae2b-7ced-472d-81b9-9f7290fbf272.png)
 2. It will update and send request at a certain time to the website and it use pyqt web class 
 ![image](https://user-images.githubusercontent.com/115136118/194527491-4b8ccd1d-5434-4963-a035-dfcc29c4d4c8.png)
+![image](https://user-images.githubusercontent.com/115136118/194527618-3c199c3d-8737-4bc5-a84e-63e4febcc5ef.png)
 
 
 

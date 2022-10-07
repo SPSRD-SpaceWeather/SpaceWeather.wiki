@@ -11,4 +11,14 @@ Welcome to the SpaceWeather wiki!
 6. After TEC ionex data extracted put it into arrays and plot the data. as time changes in an hourly manner the plot 
    also changes in the form. 
 ![ionex-tec](https://user-images.githubusercontent.com/115136118/194337672-5a7bd148-afd1-4dfc-954c-eb17ce21db7e.png)
+## Dst index (real-time) plot using web scraping technique from Kyoto Dst web
+1. Beutyfulsoup is used to scrape https://wdc.kugi.kyoto-u.ac.jp/dst_realtime/presentmonth/ and 
+2. Save the data to kyotob.csv file. 
+![image](https://user-images.githubusercontent.com/115136118/194526372-ca3cf3cf-92a6-4559-a9d6-a9319c1863b8.png)
+3. Reading the data with pandas to change it to data frame and 
+4. After it is changed into the data frame we use matplotlib to plot the data frame
+5. Then display the real time data hourly from kyoto dst
+ 
+
+
 
